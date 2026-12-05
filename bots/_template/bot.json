@@ -1,0 +1,39 @@
+{
+  "schema": "anbot-hub/bot@1",
+  "id": "template-id",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "authors": ["<your name>"],
+  "category": "industry",
+  "industry": "software",
+  "name": null,
+  "title": null,
+  "role": "一句话的岗位名",
+  "summary": "一句话：这个 Bot 做什么。",
+  "spec": {
+    "domain": "负责的范围。",
+    "notResponsible": ["明确不负责的事。"],
+    "inputs": ["开工前必须拿到的输入。"],
+    "deliverables": ["交付什么。"],
+    "dod": ["做到什么算完成，要能核对。"],
+    "escalation": ["什么时候交回上层。"],
+    "stopRules": ["什么时候停。"]
+  },
+  "instructions": "instructions.md",
+  "loadout": {
+    "skills": [
+      { "name": "anbot-debugging", "purpose": "一句话：什么时候用这个技能。", "source": "builtin" }
+    ],
+    "mcp": [],
+    "sources": []
+  },
+  "runtime": {
+    "agentPreset": "standard",
+    "effort": "high",
+    "permission": "建议的权限预设。",
+    "workspace": "建议的工作文件夹。"
+  },
+  "evals": { "path": null, "startGrade": null },
+  "assets": { "mark": null, "stickers": null },
+  "requires": { "anbot": ">=0.0.6", "plugins": [], "skills": [] }
+}
