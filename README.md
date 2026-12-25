@@ -14,7 +14,6 @@ Anbot 的公开知识与 Bot 来源仓库。Anbot 从这里取专业 Bot、现�
 | [`knowledge/industries/`](knowledge/industries/README.md) | 各行业的知识 | 任何人的私人资料、记忆、账号 |
 | [`knowledge/agents/`](knowledge/agents/README.md) | Bot 和 agent 的说明 | |
 | [`workbench/`](workbench/README.md) | 工作台模块怎么做：谁在做、存什么、人在哪儿动手 | 模块的代码（在 Anbot 仓库或各自的插件仓库） |
-| [`skills/`](skills/README.md) | 现成技能，每个目录一个标准 `SKILL.md`，供技能包页「从 GitHub 安装」 | 某个人的本机路径、账号和私人资料 |
 | [`index.json`](index.json) | 机器读的总索引：行业分类和每一个条目 | |
 
 ## 怎么用
