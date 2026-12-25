@@ -14,6 +14,7 @@ The content is written in Chinese. This page is the only English index.
 | `knowledge/industries/` | Knowledge by industry | Anyone's private files, memories or accounts |
 | `knowledge/agents/` | Notes on Bots and agents | |
 | `workbench/` | How to build a workbench module: who works, what is stored, where the person acts | Module code |
+| `skills/` | Ready-made skills, one standard `SKILL.md` per folder, for the Skills page's "Install from GitHub" | Local paths, accounts and private data of any one person |
 | `index.json` | The machine-readable index: the industries and every entry | |
 
 ## How to use it
